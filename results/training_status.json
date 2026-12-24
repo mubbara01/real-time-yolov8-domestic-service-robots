@@ -1,0 +1,7 @@
+{
+    "yolov8m_localization": "completed",
+    "yolov8m_cls": {
+        "status": "completed",
+        "elapsed_minutes": 72.9
+    }
+}

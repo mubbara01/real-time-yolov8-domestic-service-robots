@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Model weights & exports (published via GitHub Releases)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+weights/
+
+# Large media & demo outputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+outputs/
+Videos/
+
+# Raw dataset & caches (download via Roboflow)
+data/
+Customized-RB_Dataset/
+classification_crops/
+*.cache
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+*.log

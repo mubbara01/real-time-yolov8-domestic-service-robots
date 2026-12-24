@@ -1,0 +1,17 @@
+ID,Class,Train,Valid,Test,Total
+1,beer_can,1525,418,226,2169
+5,juice_can,770,221,111,1102
+15,water_bottle,601,171,96,868
+7,mirinda_can,353,80,47,480
+4,fanta_bottle,311,75,45,431
+10,redbull_can,309,83,38,430
+0,7up_can,307,79,43,429
+14,tea_can,292,78,53,423
+13,tea_bottle,291,72,46,409
+3,coke_can,283,79,42,404
+8,pepsi_bottle,270,85,45,400
+9,pepsi_can,246,77,32,355
+11,sprite_bottle,248,64,34,346
+2,coke_bottle,239,61,44,344
+6,milk_can,184,43,32,259
+12,sprite_can,169,51,17,237

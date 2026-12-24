@@ -1,0 +1,2 @@
+mAP50,mAP50-95,Precision,Recall,F1,Model,Epochs,Best_Epoch,Size_MB
+0.98378,0.81259,0.97684,0.97868,0.9777591293479019,yolov8m_localization,100,72,49.644670486450195

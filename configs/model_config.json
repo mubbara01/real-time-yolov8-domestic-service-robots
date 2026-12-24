@@ -1,0 +1,18 @@
+[
+  {
+    "Model": "yolov8m_localization",
+    "Weights": "yolov8m.pt",
+    "Parameters": "25.9M",
+    "Params_raw": 25902640,
+    "Layers": 295,
+    "Task": "Detection"
+  },
+  {
+    "Model": "yolov8m_cls",
+    "Weights": "yolov8m-cls.pt",
+    "Parameters": "17.1M",
+    "Params_raw": 17053336,
+    "Layers": 141,
+    "Task": "Classification"
+  }
+]

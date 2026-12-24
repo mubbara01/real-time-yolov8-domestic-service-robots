@@ -1,0 +1,27 @@
+# Customized-RB Dataset (16 Domestic Beverage Classes)
+# Source: https://universe.roboflow.com/rosd/final_hr/dataset/1 (CC BY 4.0)
+# Download and extract the dataset into ./data/Customized-RB_Dataset/
+
+path: ./data/Customized-RB_Dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 16
+names:
+  - 7up_can
+  - beer_can
+  - coke_bottle
+  - coke_can
+  - fanta_bottle
+  - juice_can
+  - milk_can
+  - mirinda_can
+  - pepsi_bottle
+  - pepsi_can
+  - redbull_can
+  - sprite_bottle
+  - sprite_can
+  - tea_bottle
+  - tea_can
+  - water_bottle

@@ -1,0 +1,25 @@
+{
+  "detection": {
+    "precision": 0.967,
+    "recall": 0.9874,
+    "f1_score": 0.9771,
+    "mAP50": 0.9524,
+    "mean_confidence": 0.8757
+  },
+  "pose": {
+    "objects_processed": 167,
+    "pnp_rate_pct": 26.95,
+    "mean_depth_m": 0.6956
+  },
+  "grasping": {
+    "total_scenarios": 167,
+    "graspable_count": 135,
+    "grasp_rate_pct": 80.84,
+    "mean_quality": 53.0,
+    "std_quality": 5.51
+  },
+  "speed": {
+    "mean_inference_ms": 22.3,
+    "mean_fps": 44.9
+  }
+}
